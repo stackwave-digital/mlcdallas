@@ -27,6 +27,7 @@ export default function Header() {
     { name: "Sermons", to: "/sermons" },
     { name: "Events", to: "/events" },
     { name: "Gallery", to: "/gallery" },
+    { name: "Testimonies", to: "/testimonies" },
   ];
 
   return (

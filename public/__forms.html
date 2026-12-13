@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<!--
+  Netlify Forms detection file — do not delete.
+  The site is server-rendered, so Netlify can't see the React form at deploy time.
+  This static copy registers the "testimonies" form; the page at /testimonies
+  POSTs to /__forms.html. Field names here MUST match src/routes/testimonies.tsx.
+-->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="robots" content="noindex" />
+    <title>Forms</title>
+  </head>
+  <body>
+    <form name="testimonies" data-netlify="true" netlify-honeypot="bot-field" hidden>
+      <input type="hidden" name="form-name" value="testimonies" />
+      <input type="hidden" name="subject" />
+      <input name="bot-field" />
+      <input name="name" />
+      <input name="email" type="email" />
+      <input name="phone" type="tel" />
+      <input name="title" />
+      <textarea name="testimony"></textarea>
+      <input name="share_permission" />
+    </form>
+  </body>
+</html>

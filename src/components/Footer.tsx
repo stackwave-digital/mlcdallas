@@ -88,6 +88,14 @@ export default function Footer() {
               </li>
               <li>
                 <Link
+                  to="/testimonies"
+                  className="text-primary-foreground/80 hover:text-gold transition-colors text-sm"
+                >
+                  Share a Testimony
+                </Link>
+              </li>
+              <li>
+                <Link
                   to="/"
                   hash="visit"
                   className="text-primary-foreground/80 hover:text-gold transition-colors text-sm"
